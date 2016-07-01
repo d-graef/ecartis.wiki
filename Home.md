@@ -12,6 +12,10 @@ How to build Ecartis:
 
 "git clone https://github.com/d-graef/ecartis.git"
 
-or
+or download:
 
-2. "make -f Makefile.dist"
+https://github.com/d-graef/ecartis/archive/master.zip
+
+2. Build:
+
+"make -f Makefile.dist"
